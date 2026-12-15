@@ -1,0 +1,15 @@
+{
+  "name": "swc-automatic-pragma-repro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@swc/core": "1.15.47"
+  },
+  "allowScripts": {
+    "@swc/core@1.15.47": true
+  },
+  "type": "module"
+}
