@@ -1,5 +1,4 @@
-# TypeScript transform retains a type-only React import with the automatic
-JSX runtime
+# TypeScript transform retains a type-only React import with the automatic JSX runtime
 
 ## Description
 
